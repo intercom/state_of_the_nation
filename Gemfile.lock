@@ -82,7 +82,7 @@ GEM
       method_source
       rake (>= 0.13)
       thor (~> 1.0)
-    rake (10.5.0)
+    rake (12.3.3)
     reline (0.7.0)
       io-console (~> 0.5)
     rspec (3.13.2)
@@ -125,7 +125,7 @@ DEPENDENCIES
   mysql2
   pg
   pry
-  rake (~> 10.0)
+  rake (~> 12.3)
   rspec (~> 3.0)
   rspec-rails
   shoulda-matchers
